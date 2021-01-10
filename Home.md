@@ -1,3 +1,27 @@
+# GraphAlgo
+this class implements complicated graph algorithms
+
+### get_graph 
+return the graph 
+
+### load_from_json 
+create a graph from a json file
+
+### save_to_json 
+create a json file that represents the graph
+
+### shortest_path
+return the length of the shortest path and a list of all nodes that are in that path 
+
+### connected_component 
+return a list of all nodes that are part of the strongly connected component as the chosen node
+
+### connected_components 
+return a list of all  strongly connected component  lists 
+
+### plot_graph
+plots the graph 
+
 # DiGraph:
 this class represents a directed weighted graph 
 
