@@ -80,4 +80,5 @@ return a dict of all edges that the object is their source
 ### getDest 
 return a dict of all edges that the object is their target
  
-
+### toJson
+return a dict for creating json file
