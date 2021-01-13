@@ -18,13 +18,13 @@ for more information go to the comparison folder where you can find the graphs j
 ### comparison plots:
 * shortest path :  
 
-![shortest_path](comparison/shortest_path.png)
+![shortest_path](https://github.com/porat-ah/assignment_3_oop/blob/main/comparison/shortest_path.png)
 * component :  
 
-![component](comparison/component.png)
+![component](https://github.com/porat-ah/assignment_3_oop/blob/main/comparison/component.png)
 * components :  
 
-![components](comparison/components.png)
+![components](https://github.com/porat-ah/assignment_3_oop/blob/main/comparison/components.png)
 
 
 # specs:
