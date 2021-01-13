@@ -34,39 +34,49 @@ This class is implementing complicated graph algorithms.
 
 * **plot_graph** - Plots the graph, if the nodes have a position, the nodes will be placed there, otherwise, they will be placed in a random but elegant manner. 
 
+* **getPos**- Generates a pos in a shape of a square.
+
+* **distance** - Calculates the distance an arrow needs to be for connecting between two nodes.
+
+* **des** - Finds the correct distance.
+
 # DiGraph:
-this class represents a directed weighted graph 
+This class represents a directed weighted graph.
 
-### v_size  
-return the number of nodes in the graph
+## Parameters:
+ 
+1. **Integer mc** - Number of changes we performed on the graph.
+2. **Integer edgeSize** - Number of edges in this graph .
+3. **Dictionary nodes** - Data structure the contains all of the nodes in the graph .
+4. **Boolean transpose**- Binary value which tells if the graph is transposed.
 
-### e_size 
-return the number of edges in the graph
+## Methods:
+ 
+* **getTranspose** - Returns transposition status .
 
-### get_all_v 
-return a dict of all nodes 
+* **setTranspose** - Set transposition status .
 
-### all_in_edges_of_node 
-return a dict of all edges that the given node is their target
+* **v_size** - Returns the number of nodes in the graph.
 
-### all_out_edges_of_node 
-return a dict of all edges that the given node is their source 
+* **e_size** - Returns the number of edges in the graph.
 
-### get_mc 
-return mode counter
+* **get_all_v** - Returns a dict of all nodes.
 
-### add_edge 
-connect two nodes with the given weight
+* **all_in_edges_of_node** - Return a dict of all edges that the given node is their target .
 
-### add_node 
-create a new node 
+* **all_out_edges_of_node** - Return a dict of all edges that the given node is their source .
 
-### remove_node 
-remove the chosen node from the graph
+* **get_mc** - Returns mode counter . 
 
-### remove_edge 
-disconnect the edge connecting the two chosen nodes
+* **add_edge** -Adds an edge to the graph, returns True if the edge was added successfully, False o.w. .
 
+* **add_node** -Adds a node to the graph, returns True if the node was added successfully, False o.w. .
+
+* **remove_node** - Removes the chosen node from the graph .
+
+* **remove_edge** -Removes an edge from the graph, returns true if the edge was removed successfully, False o.w. .
+
+* **get_node** -Returns a node which key is the received node_id.
 
 # Node
 this class represent a node 
