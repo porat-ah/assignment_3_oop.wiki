@@ -16,9 +16,15 @@ all the results contain load from json function meaning that the function runtim
 for more information go to the comparison folder where you can find the graphs json files , all the data base of the results and a notebook for creating the plots : 
 
 ### comparison plots:
-* shortest path :  ![shortest_path](https://github.com/porat-ah/assignment_3_oop/comparison/shortest_path.png)
-* component :  ![component](assignment_3_oop/comparison/component.png)
-* components :  ![components](assignment_3_oop/comparison/components.png)
+* shortest path :  
+
+![shortest_path](comparison/shortest_path.png)
+* component :  
+
+![component](comparison/component.png)
+* components :  
+
+![components](comparison/components.png)
 
 
 # specs:
