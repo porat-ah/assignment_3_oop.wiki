@@ -4,49 +4,29 @@ Pseudocode:
 
 ```
 
-fun Dijkstra (src , dest) -> list
-q = priorityqueue  
-q.put((src,0))
-parent = hashmap 
- // a map for storing the path from src to dest
-parent.put(src,src)
-weight = hashmap 
-// a map for storing node's weight
-weight.put(src,0)
-visited = set 
-// a set for keeping every node that was visited for stopping loops in the graph 
-visited.add(src)
+function Dijkstra(Graph, source):
 
-while( q is not empty) 
-id = q.pop
+    create vertex set Q
 
-if(id not in visited)
-visited.add(id)
-// mark the id as visited for avoiding loops
+    for each vertex v in Graph:             // Initialization
+        dist[v] ← INFINITY                  // Unknown distance from source to v
+        prev[v] ← UNDEFINED                 // Previous node in optimal path from source
+        add v to Q                          // All nodes initially in Q (unvisited nodes)
 
-if(id == dest)
-path = list
-path.add(id)
-while(id != src)
-id = parent.get(id)
-path.add(id)
-path.reverse()
-return path
-// constructing the path from src to dest
+    dist[source] ← 0                        // Distance from source to source
+    
+    while Q is not empty:
+        u ← vertex in Q with min dist[u]    // Node with the least distance will be selected first
+        remove u from Q 
+        
+        for each neighbor v of u:           // where v is still in Q.
+            alt ← dist[u] + length(u, v)
+            if alt < dist[v]:               // A shorter path to v has been found
+                dist[v] ← alt 
+                prev[v] ← u 
 
-
-edges = graph.get_edges(id)
-for _id in edges
-if (_id in visited )
-continue
-
-w = weight.get(id)
-w += graph.get_weight(_id)
-if(weight[_id] > w)
-weight[_id] = w
-q.push((_id,w))
-parnet.put(_id,id)
-// updating a new weight for lower length
+    return dist[], prev[]
+@Source: https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D_%D7%93%D7%99%D7%99%D7%A7%D7%A1%D7%98%D7%A8%D7%94 .
 ``` 
 
 for more information : 
