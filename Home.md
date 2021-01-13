@@ -16,29 +16,27 @@ This class is implementing complicated graph algorithms.
 
 * **shortest_path** - Returns the shortest path from node id1 to node id2 using Dijkstra's Algorithm, returns the distance of the path, and a list of the ids of the nodes that the path goes through. this function is implemented by Dijkstra's algorithm .
 
-* **DFS**- Implementation of DFS algorithm on a weighted directed graph using several helper functions :
-
-	* **hasNext** - Tells if the received node has an unvisited child during the runtime of the DFS algorithm.
-
-	* **getNext** - Returns the unvisited child of the received node.
-
-	* **fCc** - After performing the first DFS algorithm run, we need to make sure that in the next running of the DFS algorithm we will check only the components that were declared as "somehow connected" to the received node .
-
-	* **setAllNodeComponentsToDefaultValue** - Sets all the status and info parameters of each node to its default value.
-
-	* **listOfConnectedComponent** - Returns a list of all the connected component.
-
 * **connected_component** - Finds the Strongly Connected Component(SCC) that node id1 is a part of, using DFS algorithm, then a transposition for the vertices, and then performing another DFS algorithm, returns a list of all nodes that are part of the strongly connected component as the chosen node .
+	* **DFS**- Implementation of DFS algorithm on a weighted directed graph using several helper functions :
 
+		* **hasNext** - Tells if the received node has an unvisited child during the runtime of the DFS algorithm.
+
+		* **getNext** - Returns the unvisited child of the received node.
+
+		* **fCc** - After performing the first DFS algorithm run, we need to make sure that in the next running of the DFS algorithm we will check only the components that were declared as "somehow connected" to the received node .
+
+		* **setAllNodeComponentsToDefaultValue** - Sets all the status and info parameters of each node to its default value.
+
+		* **listOfConnectedComponent** - Returns a list of all the connected component.
 * **connected_components** - Finds all the Strongly Connected Component(SCC) in the graph, returns a list with all of the SCC lists.
 
 * **plot_graph** - Plots the graph, if the nodes have a position, the nodes will be placed there, otherwise, they will be placed in a random but elegant manner. 
 
-* **getPos**- Generates a pos in a shape of a square.
+	* **getPos**- Generates a pos in a shape of a square.
 
-* **distance** - Calculates the distance an arrow needs to be for connecting between two nodes.
+	* **distance** - Calculates the distance an arrow needs to be for connecting between two nodes.
 
-* **des** - Finds the correct distance.
+	* **des** - Finds the correct distance.
 
 # DiGraph:
 This class represents a directed weighted graph.
