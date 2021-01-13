@@ -1,7 +1,7 @@
 # code time comparison 
 this section shows time comparison of :
 * our java implementation of directed weighted graph 
-*  this implementation of directed weighted graph using python
+* this implementation of directed weighted graph using python
 * python networkx library ( networkx does not have connected component thus he does not show in this comparison ) 
 
 in this comparison we compared three algorithms : 
@@ -9,14 +9,16 @@ in this comparison we compared three algorithms :
 2. connected component : of a given node ( using DFS)
 3. connected components : return all connected components in the graph
 
-Note : all the results are in seconds , all the results contain load from json function meaning that the function runtime is lower then the results
+all the results are in seconds .
 
-for more information go to the comparison folder where you can find all the data base of the results and a notebook for creating the graphs : 
+all the results contain load from json function meaning that the function runtime is lower then the results.
 
-### comparison graphs:
-* shortest path :  ![shortest_path](./comparison/shortest_path.png)
-* component :  ![component](./comparison/component.png)
-* components :  ![components](./comparison/components.png)
+for more information go to the comparison folder where you can find the graphs json files , all the data base of the results and a notebook for creating the plots : 
+
+### comparison plots:
+* shortest path :  ![shortest_path](/comparison/shortest_path.png)
+* component :  ![component](\comparison\component.png)
+* components :  ![components](\comparison\components.png)
 
 
 # specs:
