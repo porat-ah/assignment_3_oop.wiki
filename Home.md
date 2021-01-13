@@ -13,6 +13,8 @@ create a json file that represents the graph
 ### shortest_path
 return the length of the shortest path and a list of all nodes that are in that path 
 
+this function is implemented by dijksra algorithm 
+
 ### connected_component 
 return a list of all nodes that are part of the strongly connected component as the chosen node
 
