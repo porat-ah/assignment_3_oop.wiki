@@ -46,7 +46,7 @@ This class represents a directed weighted graph.
  
 1. **Integer mc** - Number of changes we performed on the graph.
 2. **Integer edgeSize** - Number of edges in this graph .
-3. **Dictionary nodes** - Data structure the contains all of the nodes in the graph .
+3. **Dictionary {} nodes** - Data structure the contains all of the nodes in the graph .
 4. **Boolean transpose**- Binary value which tells if the graph is transposed.
 
 ## Methods:
@@ -78,28 +78,52 @@ This class represents a directed weighted graph.
 * **get_node** -Returns a node which key is the received node_id.
 
 # Node
-this class represent a node 
 
-### setPos 
-set the position of the node
+This class represents a node. 
 
-### getPos 
-return the position of the node
-
-### getId 
-return the id of the node
-
-### setSrc 
-add a new edge that the object is their source
-
-### setDest 
-add a new edge that the object is their target
-
-### getSrc 
-return a dict of all edges that the object is their source
-
-### getDest 
-return a dict of all edges that the object is their target
+## Parameters:
  
-### toJson
-return a dict for creating json file
+1. **Integer id** - Unique id for each node in the graph.
+2. **Tuple (X,Y,Z) pos**- Position of this node in the graph.
+3. **Dictionary {} end_of_edge** - A dictionary of all edges where this node is at the end of the edge.
+4. **Dictionary {} start_of_edge** - A dictionary of all edges where this node is at the start of the edge .
+5. **Integer info** - Temporary parameter, basically used in DFS algorithm .
+6. **Boolean status** - Temporary parameter, basically used in DFS algorithm .
+
+## Methods:
+
+* **setInfo**- Sets this node info parameter to the given value. 
+
+* **getInfo** - Returns the info parameter of this node .
+
+* **setStatus**- Sets this node status parameter to the given value.
+
+* **getStatus** - Returns the status parameter of this node .
+
+* **setPos** - Sets the position of the node.
+
+* **incPos** - Increases each parameter in the tuple by 10*[inputted parameter]size.
+
+* **getPos** - Returns the position of the node.
+
+* **getId** - Returns the id of the node.
+
+* **setStart** - Adds an edge to the list of all edges where this node is their src .
+
+* **setEnd** - Adds an edge to the list of all edges where this node is their dest .
+
+* **removeStart** -Removes an edge where the given id is at the end of it and this object at the start.
+
+* **removeEnd** -Removes an edge where this object is at the end of it and the given id at the start.
+
+* **getStart** -Returns the neighbors that this node is their src.
+
+* **getEnd** -Returns the neighbors that this node is their target.
+ 
+* **getDisToStart** - Returns the weight of the edge between this node and the node whose key is a key parameter.
+
+* **getDisToEnd** - Returns the weight of the edge between the node whose key is the key parameter and this node.
+
+* **toJson** - Retruns a JSON which represents this node .
+
+* **__repr__** - Returns a repr for print function.
