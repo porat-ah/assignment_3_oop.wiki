@@ -1,5 +1,5 @@
-# shortest path : (from 0 to the highest id in his SCC) 
-## java
+# Shortest path : (from 0 to the highest id in his SCC) 
+## Java
 * 0.11
 * 0.144
 * 0.739
@@ -19,7 +19,7 @@
 * 420
 * 370	
 
-## python 
+## Python 
 *	0.003
 *	0.012
 *	0.044
@@ -39,7 +39,7 @@
 *	1.204
 *	1.255
 
-## networkx:
+## NetworkX:
 *	0.017
 *	0.02
 *	0.099
