@@ -1,13 +1,10 @@
-# GraphAlgo
-
+# Contained Classes Detalization :
+## GraphAlgo
 This class is implementing complicated graph algorithms.
-
-## Parameters:
- 
+### Parameters:
 1. **DiGraph g** - The graph on whom we will perform all the algorithms.
 
-## Methods:
-
+### Methods:
 * **get_graph**- Method which returns a graph that this algorithmic class's functions will work on.
 
 * **load_from_json**- Loads a graph from a JSON file, returns True if the loading was successful, False o.w .
@@ -39,18 +36,16 @@ This class is implementing complicated graph algorithms.
 
 	* **des** - Finds the correct distance.
 
-# DiGraph:
+## DiGraph:
 This class represents a directed weighted graph.
 
-## Parameters:
- 
+### Parameters:
 1. **Integer mc** - Number of changes we performed on the graph.
 2. **Integer edgeSize** - Number of edges in this graph .
 3. **Dictionary {} nodes** - Data structure the contains all of the nodes in the graph .
 4. **Boolean transpose**- Binary value which tells if the graph is transposed.
 
-## Methods:
- 
+### Methods:
 * **getTranspose** - Returns transposition status .
 
 * **setTranspose** - Set transposition status .
@@ -77,12 +72,10 @@ This class represents a directed weighted graph.
 
 * **get_node** -Returns a node which key is the received node_id.
 
-# Node
-
+## Node
 This class represents a node. 
 
-## Parameters:
- 
+### Parameters:
 1. **Integer id** - Unique id for each node in the graph.
 2. **Tuple (X,Y,Z) pos**- Position of this node in the graph.
 3. **Dictionary {} end_of_edge** - A dictionary of all edges where this node is at the end of the edge.
@@ -90,8 +83,7 @@ This class represents a node.
 5. **Integer info** - Temporary parameter, basically used in DFS algorithm .
 6. **Boolean status** - Temporary parameter, basically used in DFS algorithm .
 
-## Methods:
-
+### Methods:
 * **setInfo**- Sets this node info parameter to the given value. 
 
 * **getInfo** - Returns the info parameter of this node .
@@ -127,3 +119,8 @@ This class represents a node.
 * **toJson** - Retruns a JSON which represents this node .
 
 * **__repr__** - Returns a repr for print function.
+
+
+
+
+
