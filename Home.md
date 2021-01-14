@@ -73,7 +73,7 @@ This class represents a directed weighted graph.
 
 * **remove_node** - Removes the chosen node from the graph .
 
-* **remove_edge** -Removes an edge from the graph, returns true if the edge was removed successfully, False o.w. .
+	* **remove_edge** -Removes an edge from the graph, returns true if the edge was removed successfully, False o.w. .
 
 * **get_node** -Returns a node which key is the received node_id.
 
