@@ -1,5 +1,5 @@
-# component (id = 0)
-## java 
+# Component (id = 0)
+## Java 
 *	0.09
 *	0.133
 *	0.276
@@ -19,7 +19,7 @@
 *	2.589
 *	5
  
-## python
+## Python
 *	0.005
 *	0.006
 *	0.058
