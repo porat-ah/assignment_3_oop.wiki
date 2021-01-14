@@ -59,4 +59,4 @@ json format :
 ```
 graph:
 
-![simplerun]
+![simplerun](https://github.com/porat-ah/assignment_3_oop/blob/main/src/simplecode.png)
