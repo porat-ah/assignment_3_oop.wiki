@@ -1,5 +1,5 @@
 # Code time comparison 
-this section shows a time comparison of :
+This section shows a time comparison of :
 * Our java implementation of a directed weighted graph 
 * This implementation of the directed weighted graph using python
 * Python NetworkX library ( NetworkX does not have connected component thus he does not show in this comparison ) 
